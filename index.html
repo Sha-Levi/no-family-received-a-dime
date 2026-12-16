@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No family received a dime: what the school choice coverage left out</title>
+<meta name="description" content="South Carolina’s school voucher program, the Education Scholarship Trust Fund (ESTF), paid out $57.7 million in 2025-26. Not one family received a dime. Where the money went, who holds it, and the records nobody has reported.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="South Carolina’s school voucher program paid out $57.7 million. Not one family received a dime.">
+<meta property="og:description" content="Where the Education Scholarship Trust Fund money went, who holds it, and the records nobody has reported.">
+<meta property="og:url" content="https://sha-levi.github.io/no-family-received-a-dime/">
+<meta property="og:image" content="https://sha-levi.github.io/no-family-received-a-dime/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--ground:#1a1c2c;--panel:#212437;--panel2:#282c42;--gold:#dcb33f;--gold-dim:#3a3424;--ink:#f1f2f6;--ink2:#bcc0d0;--ink3:#8b90a6;--rule:#363a52;--zero:#b4605f;--zero-dim:#3a2629}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.serif,h1,h2,h3{font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+a{color:var(--gold);text-underline-offset:2px}
+strong{color:#fff}
+p{margin:.9em 0}
+ul,ol{padding-left:1.35em}
+li{margin:.45em 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+
+/* masthead */
+header.mast{padding:56px 0 26px;border-bottom:1px solid var(--rule)}
+.eyebrow{font:700 .74rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:0}
+h1{font-size:2.5rem;line-height:1.15;margin:.35em 0 .4em;font-weight:700}
+.dek{color:var(--ink2);font-size:1.15rem;margin:0 0 1em;max-width:44em}
+.byline{color:var(--ink3);font-size:.85rem}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 14px 12px}
+.stat b{display:block;font-family:Charter,"Bitstream Charter",Cambria,Georgia,serif;font-size:1.75rem;line-height:1.1;color:var(--gold)}
+.stat span{display:block;font-size:.82rem;line-height:1.35;color:var(--ink2);margin-top:6px}
+.stat.zero{border-color:var(--zero)}
+.stat.zero b{color:#e7a0a0}
+
+/* nav pills */
+nav.pills{position:sticky;top:0;z-index:5;background:rgba(26,28,44,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.pills .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.pills .wrap::-webkit-scrollbar{display:none}
+nav.pills a{flex:0 0 auto;font-size:.8rem;font-weight:600;color:var(--ink2);text-decoration:none;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:5px 12px}
+nav.pills a:hover{color:var(--ink);border-color:var(--gold)}
+
+/* sections */
+section{padding:8px 0 10px}
+section+section{border-top:1px solid var(--rule)}
+section .eyebrow{margin-top:44px}
+h2{font-size:1.75rem;line-height:1.2;margin:.3em 0 .6em;font-weight:700}
+h3{font-size:1.15rem;margin:1.5em 0 .4em}
+.inshort{background:var(--panel);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:.5em 1.3em .8em;margin:26px 0 8px}
+.inshort h2{font-size:1.15rem;margin:.6em 0 .2em}
+.lede{font-size:1.08rem}
+
+/* citations */
+.src{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.74em;color:var(--ink3)}
+.src.attr::before{content:"· "}
+
+/* exhibits */
+.exhibit{background:var(--panel);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:14px 18px 15px;margin:14px 0}
+.exhibit .lbl{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.74rem;color:var(--ink3);margin-bottom:6px}
+.exhibit q,.exhibit .q{display:block;font-family:Charter,"Bitstream Charter",Cambria,Georgia,serif;font-size:1.2rem;line-height:1.45;color:var(--ink);quotes:"“" "”"}
+.exhibit .hl{color:var(--gold);font-weight:700}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.pair .exhibit{margin:0}
+.pair .tag{font:700 .7rem/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.exhibit.zero{border-left-color:var(--zero)}
+.exhibit.zero .tag{color:#e7a0a0}
+
+/* numbered steps */
+ol.steps{list-style:none;padding:0;margin:16px 0;counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ol.steps li{counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:10px 14px 10px 50px;margin:0;font-size:.95rem;line-height:1.5}
+ol.steps li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--gold-dim);color:var(--gold);font:700 .85rem/26px Charter,Georgia,serif;text-align:center}
+
+/* figure */
+figure{margin:22px 0;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:16px 16px 10px}
+figure .fig-title{font-family:Charter,"Bitstream Charter",Cambria,Georgia,serif;font-weight:700;font-size:1.05rem;margin:0 0 8px}
+figcaption{color:var(--ink3);font-size:.84rem;margin-top:8px}
+figure svg{display:block;width:100%;height:auto}
+.fig-v{display:none}
+@media (max-width:640px){.fig-h{display:none}.fig-v{display:block}}
+
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin:14px 0;background:var(--panel);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:.55em .75em;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--ink2);font-weight:600;background:var(--panel2)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;color:#fff}
+td.none{color:#e7a0a0;font-weight:700}
+.tbl{overflow-x:auto}
+
+/* bars */
+.bars{margin:16px 0;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:14px 16px}
+.bar{display:grid;grid-template-columns:210px 1fr 64px;gap:10px;align-items:center;margin:7px 0;font-size:.9rem}
+.bar .track{background:var(--panel2);border-radius:4px;height:16px;overflow:hidden}
+.bar .fill{height:100%;background:var(--ink3);border-radius:4px}
+.bar.top .fill{background:var(--gold)}
+.bar .v{text-align:right;font-weight:700;color:var(--ink)}
+.bar.top .v{color:var(--gold)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 15px;font-size:.95rem;line-height:1.55}
+.card .k{display:block;font:700 .72rem/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+ul.accounts{list-style:none;padding:0;margin:14px 0}
+ul.accounts li{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:13px 16px;margin:10px 0;line-height:1.6}
+ul.accounts li>strong:first-child{display:block;font:700 .74rem/1.3 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+
+/* timeline */
+ol.timeline{list-style:none;margin:18px 0;padding:0 0 0 22px;border-left:2px solid var(--rule)}
+ol.timeline li{position:relative;margin:0 0 16px;padding-left:12px}
+ol.timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ground);border:2px solid var(--gold)}
+ol.timeline .d{display:block;font:700 .74rem/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+ol.timeline li.last::before{background:var(--gold)}
+
+/* records checklist */
+ul.records{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ul.records li{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:11px 14px 11px 42px;margin:0;font-size:.93rem;line-height:1.5}
+ul.records li::before{content:"";position:absolute;left:14px;top:14px;width:14px;height:14px;border:2px solid var(--gold);border-radius:2px}
+
+details{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:.7em 1.1em;margin:14px 0}
+details[open]{padding-bottom:1em}
+summary{cursor:pointer;font-weight:700;color:var(--ink)}
+summary::marker{color:var(--gold)}
+details h3:first-of-type{margin-top:1em}
+
+.caption{color:var(--ink3);font-size:.84rem;margin-top:.2em}
+footer{color:var(--ink3);font-size:.85rem;margin-top:40px;border-top:1px solid var(--rule);padding:22px 0 70px}
+.ror{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 18px 6px;margin:18px 0;color:var(--ink2);font-size:.86rem;line-height:1.6}
+.ror .eyebrow{margin:2px 0 6px}
+.ror .sig{font-family:Charter,"Bitstream Charter",Cambria,Georgia,serif;color:var(--ink);font-size:.95rem;line-height:1.55;margin-top:14px}
+
+@media (max-width:640px){
+ body{font-size:16px}
+ h1{font-size:1.9rem}
+ h2{font-size:1.4rem}
+ .stats{grid-template-columns:1fr 1fr}
+ .stat b{font-size:1.45rem}
+ ol.steps,.cards,.pair,ul.records{grid-template-columns:1fr}
+ .bar{grid-template-columns:120px 1fr 54px;font-size:.82rem}
+ .exhibit q,.exhibit .q{font-size:1.08rem}
+ th,td{padding:.45em .5em}
+ table{font-size:.85rem}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+<div class="wrap">
+<p class="eyebrow">South Carolina school vouchers · Education Scholarship Trust Fund (ESTF) · December 2026</p>
+<h1>No family received a dime: what the school choice coverage left out</h1>
+<p class="dek">South Carolina’s school voucher program paid out $57.7 million in 2025-26. Every dollar went to vendors. Here is where the money went, who holds it, and the records nobody has reported.</p>
+<p class="byline">A review of the statute, the Department of Education’s own reports and the public record · December 2026</p>
+<div class="stats">
+<div class="stat"><b>$57.7M</b><span>paid out through the program, 2025-26</span></div>
+<div class="stat zero"><b>$0</b><span>paid to families</span></div>
+<div class="stat"><b>$43.2M</b><span>to private school tuition and fees</span></div>
+<div class="stat"><b>$12,831.75</b><span>in trustee fees, 2024-25. Trustee not named.</span></div>
+</div>
+</div>
+</header>
+
+<nav class="pills" aria-label="Sections">
+<div class="wrap">
+<a href="#path">Money path</a>
+<a href="#trustee">Trustee</a>
+<a href="#oneway">One-way money</a>
+<a href="#tuition">Tuition</a>
+<a href="#families">Families</a>
+<a href="#testing">Test data</a>
+<a href="#accounts">Official accounts</a>
+<a href="#growth">Expansion</a>
+<a href="#home">Home education</a>
+<a href="#binding">Findings that bind</a>
+<a href="#public">Public reaction</a>
+<a href="#records">Records</a>
+<a href="#sources">Sources</a>
+</div>
+</nav>
+
+<main class="wrap">
+
+<div class="inshort">
+<h2>In short</h2>
+<ul>
+<li>No family received a dime. Under the 2025 law, money moves from the treasury into a trust held by a private trustee, through ClassWallet, to approved vendors.</li>
+<li>No report or news story reviewed here names the trustee who holds the money. The Department of Education’s own report to the legislature lists the trustee’s fees and does not name it.</li>
+<li>In 2025-26, $43.2 million of $57.7 million paid private school tuition.</li>
+<li>In the first year, most students without usable scores were not required to test or took tests the Department accepts. In the December review the oversight committee counted SC READY only.</li>
+<li>Senators said in February 2026 that the Department had made liars of them, and called the home-education track a catastrophe in April. By July they had let it roughly double.</li>
+<li>Called a failure every year, the program grows every year, and the blame lands on families who never held the money.</li>
+</ul>
+</div>
+
+<p class="lede">No family in South Carolina’s Education Scholarship Trust Fund received a dime. Under the 2025 law, every dollar moves from the state treasury into a trust held by a private trustee, then through a contracted platform to an approved vendor.</p>
+<p>Coverage of the Education Oversight Committee’s (EOC) review on December 14, 2026 described the program as providing “eligible families with taxpayer-funded scholarships.” <span class="src attr">WIS, Dec. 14, 2026</span> It reported no academic advantage and raised spending concerns. It did not name who holds the money, who was paid, or why families answer for money they never held.</p>
+
+<section id="path">
+<p class="eyebrow">01 · Money path</p>
+<h2>Money never touches a family</h2>
+<p>State law routes every dollar away from the parent. Section 59-8-125(A) sends every payment through the Department’s online system for services a parent authorizes, and parents may not be reimbursed for out-of-pocket expenses. Section 59-8-120(G) bars providers from refunding, rebating or sharing scholarship money with a parent or student.</p>
+
+<div class="pair">
+<div class="exhibit"><div class="lbl">S.C. Code §59-8-110(2) · the law’s own definition</div><q>the individual account that is administered by the department to which funds are <span class="hl">allocated to the parent</span> of an eligible student to pay for qualifying expenses.</q></div>
+<div class="exhibit"><div class="lbl">S.C. Code §59-8-125(A)</div><q>Parents may <span class="hl">not be reimbursed</span> for out-of-pocket expenses.</q></div>
+</div>
+
+<p>Under the current statute, every dollar follows one path:</p>
+<ol class="steps">
+<li>The State Treasurer transfers $7,500 per scholarship student into the fund for 2025-26 (§59-8-120(C)). For 2026-27 the amount is $7,634.</li>
+<li>Statute declares the money “not funds of the State but are instead held in trust” (§59-8-120(A)(1)).</li>
+<li>A trustee appointed by the State Superintendent holds it. That trustee cannot be a public entity or a public employee (§59-8-120(A)(2)).</li>
+<li>Up to five percent of the fund may go to the Department for administration and to the trustee’s fee (§59-8-125(B)).</li>
+<li>Quarterly, the trustee deposits money into individual student accounts, the first deposit by July 31 (§59-8-120(E)).</li>
+<li>Those accounts sit inside ClassWallet, a private platform the Department contracted to distribute the funds.</li>
+<li>A parent can only direct a payment: Direct Pay against an approved provider’s invoice, or a purchase in the ClassWallet Marketplace. Per the Department’s own FAQ, there is no reimbursement.</li>
+<li>An approved education service provider receives the payment (§59-8-110(7)).</li>
+</ol>
+
+<figure>
+<p class="fig-title">Every dollar ends at a vendor; none reaches a family</p>
+<svg class="fig-h" viewBox="0 58 960 362" role="img" aria-label="Money path: State Treasury to trust fund to ClassWallet student accounts to approved vendors. Unused or revoked money reverts to the trust. Up to 5 percent goes to the Department and the trustee's fee. The parent only directs payments. Families receive nothing. If the program ends, the remainder goes to an education account the General Assembly has not named.">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dcb33f"/></marker>
+<marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b90a6"/></marker>
+</defs>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
+<path d="M565 150V92H335V146" fill="none" stroke="#8b90a6" stroke-width="1.6" marker-end="url(#am)"/>
+<text x="450" y="82" font-size="13" fill="#bcc0d0">unused or revoked money reverts to the trust</text>
+<rect x="20" y="150" width="170" height="84" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="105" y="180" font-size="16" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">State Treasury</text>
+<text x="105" y="202" font-size="13" fill="#bcc0d0">$7,500 per student</text>
+<text x="105" y="220" font-size="13" fill="#bcc0d0">2025-26</text>
+<rect x="250" y="150" width="170" height="84" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="335" y="180" font-size="16" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">Trust fund</text>
+<text x="335" y="202" font-size="13" fill="#bcc0d0">private trustee</text>
+<text x="335" y="220" font-size="13" fill="#bcc0d0">“not funds of the State”</text>
+<rect x="480" y="150" width="170" height="84" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="565" y="180" font-size="16" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">ClassWallet</text>
+<text x="565" y="202" font-size="13" fill="#bcc0d0">student accounts</text>
+<text x="565" y="220" font-size="13" fill="#bcc0d0">contracted platform</text>
+<rect x="710" y="146" width="230" height="92" rx="10" fill="#3a3424" stroke="#dcb33f" stroke-width="2"/>
+<text x="825" y="178" font-size="17" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">Approved vendors</text>
+<text x="825" y="200" font-size="13" fill="#f1f2f6">576 in 2025-26</text>
+<text x="825" y="219" font-size="13" fill="#dcb33f" font-weight="700">$57.7 million paid</text>
+<path d="M190 192H244" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M420 192H474" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M650 192H704" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M360 234V316" stroke="#8b90a6" stroke-width="1.6" marker-end="url(#am)"/>
+<rect x="268" y="322" width="150" height="74" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="343" y="350" font-size="15" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">Up to 5%</text>
+<text x="343" y="370" font-size="12.5" fill="#bcc0d0">Department and</text>
+<text x="343" y="386" font-size="12.5" fill="#bcc0d0">trustee’s fee</text>
+<path d="M290 234V268H105V316" fill="none" stroke="#8b90a6" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#am)"/>
+<rect x="20" y="322" width="170" height="90" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="105" y="348" font-size="14" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">If the program ends</text>
+<text x="105" y="368" font-size="12.5" fill="#bcc0d0">remainder to an education</text>
+<text x="105" y="384" font-size="12.5" fill="#bcc0d0">account the legislature</text>
+<text x="105" y="400" font-size="12.5" fill="#bcc0d0">has not named</text>
+<path d="M565 320V240" stroke="#8b90a6" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#am)"/>
+<text x="598" y="284" font-size="12.5" fill="#bcc0d0">directs</text>
+<rect x="490" y="322" width="150" height="74" rx="10" fill="#282c42" stroke="#363a52" stroke-width="1.5"/>
+<text x="565" y="350" font-size="15" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">Parent</text>
+<text x="565" y="370" font-size="12.5" fill="#bcc0d0">directs payments only</text>
+<text x="565" y="386" font-size="12.5" fill="#bcc0d0">receives nothing</text>
+<rect x="710" y="322" width="230" height="74" rx="10" fill="#3a2629" stroke="#b4605f" stroke-width="2"/>
+<text x="825" y="352" font-size="17" font-weight="700" fill="#e7a0a0" font-family="Charter,Georgia,serif">Families: $0</text>
+<text x="825" y="374" font-size="12.5" fill="#e7c4c4">no cash · no reimbursement</text>
+<text x="825" y="390" font-size="12.5" fill="#e7c4c4">no refunds or sharing from vendors</text>
+</g>
+</svg>
+<svg class="fig-v" viewBox="0 0 360 740" role="img" aria-label="Money path, stacked: State Treasury, trust fund, ClassWallet accounts, approved vendors. Families receive nothing.">
+<defs>
+<marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dcb33f"/></marker>
+<marker id="am2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8b90a6"/></marker>
+</defs>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
+<rect x="20" y="10" width="270" height="70" rx="10" fill="#282c42" stroke="#363a52"/>
+<text x="155" y="38" font-size="17" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">State Treasury</text>
+<text x="155" y="60" font-size="13.5" fill="#bcc0d0">$7,500 per student, 2025-26</text>
+<path d="M155 80V110" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag2)"/>
+<rect x="20" y="116" width="270" height="84" rx="10" fill="#282c42" stroke="#363a52"/>
+<text x="155" y="142" font-size="17" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">Trust fund</text>
+<text x="155" y="164" font-size="13.5" fill="#bcc0d0">private trustee</text>
+<text x="155" y="184" font-size="13.5" fill="#bcc0d0">“not funds of the State”</text>
+<path d="M155 200V230" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag2)"/>
+<rect x="20" y="236" width="270" height="70" rx="10" fill="#282c42" stroke="#363a52"/>
+<text x="155" y="264" font-size="17" font-weight="700" fill="#dcb33f" font-family="Charter,Georgia,serif">ClassWallet</text>
+<text x="155" y="286" font-size="13.5" fill="#bcc0d0">student accounts · parent directs</text>
+<path d="M290 271H325V158H296" fill="none" stroke="#8b90a6" stroke-width="1.6" marker-end="url(#am2)"/>
+<text x="343" y="214" font-size="12" fill="#bcc0d0" transform="rotate(90 343 214)">unused money reverts</text>
+<path d="M155 306V336" stroke="#dcb33f" stroke-width="2" marker-end="url(#ag2)"/>
+<rect x="20" y="342" width="270" height="76" rx="10" fill="#3a3424" stroke="#dcb33f" stroke-width="2"/>
+<text x="155" y="372" font-size="18" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">Approved vendors</text>
+<text x="155" y="396" font-size="14" fill="#dcb33f" font-weight="700">576 · $57.7 million paid</text>
+<rect x="20" y="438" width="270" height="80" rx="10" fill="#3a2629" stroke="#b4605f" stroke-width="2"/>
+<text x="155" y="466" font-size="18" font-weight="700" fill="#e7a0a0" font-family="Charter,Georgia,serif">Families: $0</text>
+<text x="155" y="488" font-size="13" fill="#e7c4c4">no cash · no reimbursement</text>
+<text x="155" y="506" font-size="13" fill="#e7c4c4">no refunds or sharing from vendors</text>
+<rect x="20" y="538" width="270" height="80" rx="10" fill="#282c42" stroke="#363a52"/>
+<text x="155" y="566" font-size="15" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">Up to 5%</text>
+<text x="155" y="588" font-size="13" fill="#bcc0d0">to the Department</text>
+<text x="155" y="606" font-size="13" fill="#bcc0d0">and the trustee’s fee</text>
+<rect x="20" y="638" width="270" height="92" rx="10" fill="#282c42" stroke="#363a52"/>
+<text x="155" y="664" font-size="15" font-weight="700" fill="#f1f2f6" font-family="Charter,Georgia,serif">If the program ends</text>
+<text x="155" y="686" font-size="13" fill="#bcc0d0">remainder to an education</text>
+<text x="155" y="704" font-size="13" fill="#bcc0d0">account the legislature</text>
+<text x="155" y="720" font-size="13" fill="#bcc0d0">has not named</text>
+</g>
+</svg>
+<figcaption>Money runs to a vendor and stops there. Unused or revoked money cycles back into the trust, and the parent only directs payments. Sources: S.C. Code §§59-8-110, -120, -125; S.C. Department of Education.</figcaption>
+</figure>
+
+<h3>Same money, a new label</h3>
+<p>Parents are named as the recipients because the Constitution forbids public money going directly to a private school. Article XI, Section 4 bars public funds for the direct benefit of any religious or other private educational institution. On September 11, 2024, in <em>Eidson v. South Carolina Department of Education</em>, the state Supreme Court ruled 3-2 that paying private school tuition from the program violated that section.</p>
+<p>Lawmakers answered by relabeling the money, not redirecting it. S.62, signed May 7, 2025 as Act 11, states in its title that it will recharacterize the fund’s corpus and establish a trustee. In House committee in February 2025, the bill’s recitals cited <em>Hartness v. Patterson</em> (1971) and modeled the program on Higher Education Tuition Grants and the Education Lottery Act, where the grant goes to the student on paper. They had the General Assembly find that the money will “cease to be public funds upon that deposit,” that any benefit to a private school is “indirect only,” and that Chief Justice Kittredge’s description of the program represents how the new act is structured. That description was his dissent in <em>Eidson</em>; the court’s majority ruled the other way. The enacted law dropped the recitals and kept the label.</p>
+
+<div class="pair">
+<div class="exhibit"><div class="tag">2022</div><div class="lbl">H.935, Education Scholarship Account Act, House version</div><q>these <span class="hl">state funds</span> to belong to parents</q></div>
+<div class="exhibit"><div class="tag">2025</div><div class="lbl">S.C. Code §59-8-120(A)(1), as enacted by Act 11</div><q><span class="hl">not funds of the State</span> but are instead held in trust</q></div>
+</div>
+
+<p>The money is still appropriated from the general fund. The Department’s own accountability report lists the program’s general fund support at $30 million actual and $60 million projected. <span class="src attr">SCDE FY2025-26 Accountability Report</span></p>
+<p>Section 59-8-110(2) defines the fund as an account “to which funds are allocated to the parent of an eligible student.” The same statute makes the students the trust’s beneficiaries, holding equitable title to the money (§59-8-120(A)(1)). That same chapter bars reimbursing the parent and bars providers from refunding or sharing any of it with the parent. On paper the parent’s name carries the constitutional weight and the child holds title; in practice the vendor collects the money. In 2025-26, $43.2 million went to private school tuition and fees.</p>
+</section>
+
+<section id="trustee">
+<p class="eyebrow">02 · Trustee</p>
+<h2>Nobody names the trustee</h2>
+<p>Statute gives the trustee custody of everything. Under §59-8-120(B), the trustee holds, manages, controls and administers all money placed into or accruing within the fund. It is bound by all duties of trustees under South Carolina law (§59-8-120(A)(2)), and the Department pays its fee on receipt of its invoice (§59-8-125(C)).</p>
+<div class="exhibit"><div class="lbl">S.C. Code §59-8-120(B)</div><q>The trustee shall <span class="hl">hold, manage, control, and administer</span> the monies placed into or accruing within the fund</q></div>
+<p>The trustee serves at the State Superintendent’s will, chosen in her sole discretion (§59-8-120(A)(2)). Statute requires five years as trustee of a nonprofit, public trust or nonfamilial trust holding more than $5 million, or a master’s degree in accounting, public administration or a related field, plus a statement of economic interests. Statute requires education service providers to post surety bonds (§59-8-150(B)(2)). It requires no bond of the trustee and no report from it. The trustee transfers up to five percent of the fund to the Department for oversight and for the trustee’s fee (§59-8-125(B)), and the Department pays the trustee’s invoice (§59-8-125(C)).</p>
+<p>The superintendent who appoints the trustee founded Palmetto Promise Institute, the state’s leading school choice lobby, ran it from 2013 until her 2022 election, and chaired the Education Oversight Committee before taking office. <span class="src attr">EOC release on her election as chair; SCDE press kit</span></p>
+
+<h3>Paid, and never named</h3>
+<p>The Department’s 2024-25 report to the Senate Finance and House Ways and Means chairmen, signed by Superintendent Ellen Weaver, reports every administrative payee by role alone:</p>
+<div class="tbl"><table>
+<thead><tr><th>Line in the Department’s report, FY2024-25</th><th class="num">Amount</th><th>Name given</th></tr></thead>
+<tbody>
+<tr><td>Program implementation, “primary administrative contractor”</td><td class="num">$261,450.00</td><td class="none">None</td></tr>
+<tr><td>Participant program navigation supports</td><td class="num">$88,737.50</td><td class="none">None</td></tr>
+<tr><td>“Fees to the Program Trustee”</td><td class="num">$12,831.75</td><td class="none">None</td></tr>
+<tr><td>Salary and benefits, Department employees</td><td class="num">$106,250.00</td><td>Department</td></tr>
+<tr class="total"><td>Total, 1.56% of the $30 million appropriated</td><td class="num">$469,269.25</td><td></td></tr>
+</tbody>
+</table></div>
+<p class="caption">S.C. Department of Education, ESTF Report to General Assembly on Administrative Spending, Dec. 2025.</p>
+<p>As the Gazette reported it, House Education Chairwoman Shannon Erickson told reporters in 2025 that putting a single person in charge of paying tuition should be enough to make the law constitutional. <span class="src attr">SC Daily Gazette, 2025</span> That person is the one no public record names.</p>
+<p>No material reviewed for this report names the trustee. That includes the WIS report, the Department’s December 10 release and its coverage, the Department’s report to the legislature on administrative spending, both Participant Guides, the provider guide, the Department’s 2025-26 accountability report, the EOC’s working slides, the Department’s FAQ, ClassWallet’s program page, and Daily Gazette and The State reporting.</p>
+
+<h3>A record exists for every payment</h3>
+<p>ClassWallet is named, as the payment platform. Its page for vendors tells them to link a bank account to receive payments from families and students. A contractor that processes every payment describes that money as coming from families the law bars from touching it.</p>
+<p>Every payment ran through ClassWallet against an approved vendor’s invoice or a Marketplace order, so a transaction record exists for each one. EOC deputy director Matthew Lavery said the agency can see how much was spent but not on what. EOC staff have asked for “appropriate access to fund-use records.” Those records exist; the oversight agency does not have them.</p>
+<p>The Department checks those records item by item. In September 2025 its transaction checks flagged $6,547 in Apple products, computer displays and graphing calculators allegedly bought over four days to resell, and at its request the South Carolina Law Enforcement Division (SLED) filed two counts of breach of trust with fraudulent intent. The Department referred a second case. <span class="src attr">SLED release, Feb. 19, 2026; SC Daily Gazette, Feb. 19, 2026</span> Records that caught $6,547 in four days would show what $2.59 million bought. In no record reviewed has the Department referred a vendor.</p>
+</section>
+
+<section id="oneway">
+<p class="eyebrow">03 · One-way money</p>
+<h2>Money moves one way: into the trust, out to vendors</h2>
+<p>While the program runs, money that leaves the treasury has two exits under the statute: a vendor, or the administrative share and trustee fee.</p>
+<div class="cards">
+<div class="card"><span class="k">Student stays eligible</span>The unused balance rolls to the next school year (§59-8-125(F)).</div>
+<div class="card"><span class="k">Account closed or student leaves</span>Remaining money reverts to the trust, not to the treasury (§59-8-125(E)). Money also reverts when instruction stops for thirty days (§59-8-130).</div>
+<div class="card"><span class="k">Back to the zoned school</span>A child who re-enrolls in the zoned public school mid-year loses eligibility, and unused funds are revoked.</div>
+<div class="card"><span class="k">While the program runs</span>All money and all earnings stay in the fund until disbursed. None of it may revert to the general fund or be appropriated by the General Assembly for any other purpose (§59-8-120(A)(1)).</div>
+</div>
+<div class="exhibit"><div class="lbl">S.C. Code §59-8-120(A)(1) · if the program ends</div><q>the trustee shall deposit all remaining amounts in the trust fund to a specific education account separate from the general fund <span class="hl">designated by the General Assembly</span></q></div>
+<p>No statute names that account, says who holds it, or says whether the money in it belongs to the State. The fund is defined as the students’ individual accounts (§59-8-110(2)), so unspent balances go too. The students hold equitable title to that money, and none of it follows them out. The legislature that declared the money not the State’s keeps the power to say where it goes.</p>
+<p>The 2023 law that first created the program kept the fund at the Department, sent every closed account back into the fund, capped administration at two percent, and said nothing about the program ending. <span class="src attr">S.C. Code ch. 8, 2024 edition</span> The 2025 rewrite added the “not funds of the State” label, the trustee, the bar on returning money to the general fund, and the end-of-program account.</p>
+
+<h3>What families are told, and what the statute says</h3>
+<div class="pair">
+<div class="exhibit zero"><div class="tag">What families are told</div><div class="lbl">SCDE, 2026-27 ESTF Participant Guide</div><q>If the student leaves or is removed from the ESTF program, any remaining funds will be <span class="hl">returned to the State</span>.</q></div>
+<div class="exhibit"><div class="tag">What the statute says</div><div class="lbl">S.C. Code §§59-8-125(E), 59-8-120(A)(1)</div><div class="q">Remaining funds revert to the trust. The money is “not funds of the State.”</div></div>
+</div>
+<p>Money pulled from one student’s account stays in the trust to pay another student’s vendors. It never returns to taxpayers and never reaches a family.</p>
+
+<h3>First-year money, and where it went</h3>
+<p>In the program’s first year, the EOC found the Department approved applicants without first verifying eligibility. About $1.5 million was awarded to accounts of students who did not qualify. <span class="src attr">The State, March 2025</span> In September 2024 the Department removed 1,005 students who appeared enrolled in both their zoned district and the program.</p>
+<p>Before removal, $63,670 had been spent from 82 of those accounts. No report says what it bought or whether families or vendors repaid it. Afterward, the Department pulled the remaining $1.4 million back, and one parent reported money removed from the account without explanation. <span class="src attr">SC Daily Gazette, Jan. 12, 2026</span> Asked by The State in March 2025 about the funds, the Department’s spokesman declined to comment and said more data would come in a report due that summer.</p>
+</section>
+
+<section id="tuition">
+<p class="eyebrow">04 · Tuition</p>
+<h2>$43.2 million of $57.7 million paid private school tuition</h2>
+<p>Department figures put 2025-26 spending at $57.7 million. Three-quarters went to private school tuition.</p>
+<div class="bars" role="img" aria-label="2025-26 spending: private school tuition and fees $43.2 million; computers and devices $6.0 million; instructional materials $2.7 million; tutoring $2.7 million; curriculum $1.1 million; textbooks $0.9 million.">
+<div class="bar top"><span>Private school tuition and fees</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="v">$43.2M</span></div>
+<div class="bar"><span>Computers and devices</span><div class="track"><div class="fill" style="width:13.9%"></div></div><span class="v">$6.0M</span></div>
+<div class="bar"><span>Instructional materials</span><div class="track"><div class="fill" style="width:6.25%"></div></div><span class="v">$2.7M</span></div>
+<div class="bar"><span>Tutoring</span><div class="track"><div class="fill" style="width:6.25%"></div></div><span class="v">$2.7M</span></div>
+<div class="bar"><span>Curriculum</span><div class="track"><div class="fill" style="width:2.55%"></div></div><span class="v">$1.1M</span></div>
+<div class="bar"><span>Textbooks</span><div class="track"><div class="fill" style="width:2.08%"></div></div><span class="v">$0.9M</span></div>
+</div>
+<p class="caption">S.C. Department of Education, 2025-26 ESTF report, as reported by the Times and Democrat and Manning Live. Those six lines total $56.6 million; about $1.1 million is not itemized in the coverage.</p>
+<p>Approved providers numbered 576: 336 in-person private schools, 120 individual class providers, 61 online schools, 37 public school districts and 22 charter schools. Public districts are vendors too. Twenty-six districts set themselves up to take transfer students through the program, so some of the trust’s money returns to the public system as attendance fees.</p>
+<p>Two state agencies do not agree on how many students the program served: 11,258 by EOC figures, 11,333 by Department figures, under a cap of 10,000 at any one time.</p>
+<p>Vendors raised prices. In the EOC’s second-year parent survey, with nearly 1,700 responses, some parents reported private schools and other vendors charging scholarship students more than paying customers. The EOC did not measure how often. One family lost a discount once the school learned of the scholarship. Teachers reported their school required them to pay their own children’s tuition from the scholarship, for children who had previously attended free.</p>
+<p>EOC researcher Jenny May called the survey results overwhelmingly positive; the price complaints sat in parents’ comments. Sen. Ross Turner said those things “are going to have to be ironed out” and proposed no specifics.</p>
+</section>
+
+<section id="families">
+<p class="eyebrow">05 · Families</p>
+<h2>A family gets an app, a vendor list and new requirements</h2>
+<p>An account can pay for tuition at an approved private school, computers and devices, curriculum, tutoring, therapies, online courses and test preparation. Uniforms, transportation up to $3,000 and out-of-district public school fees also qualify. Purchases go only to Department-approved vendors, at prices the vendors set.</p>
+<h3>What each kind of family gets</h3>
+<div class="cards">
+<div class="card"><span class="k">Already paying private tuition</span>In 2025-26, 59% of applicants were neither entering kindergarten nor coming from public school. For these families the trust pays the school some or all of a bill they were paying themselves, and only while the school leaves its price alone.</div>
+<div class="card"><span class="k">Moving from public to private</span>Tuition up to the award amount. Whatever $7,500 does not cover, the family pays.</div>
+<div class="card"><span class="k">Educating at home through the program</span>Curriculum, devices, classes and tutoring from approved vendors, in exchange for state testing and an attestation not to homeschool under the statutory options.</div>
+<div class="card"><span class="k">Transferring to another public district</span>The money goes to that district as an attendance fee.</div>
+</div>
+<h3>What every family takes on</h3>
+<ul>
+<li>An application, attestations and a signed award agreement.</li>
+<li>Testing for grades 3 through 11. Even when a school gives the test, the parent must confirm it, complete the ESTF Testing Report Form and email the score report as a PDF.</li>
+<li>Exposure to having the account balance pulled on the state’s word. Parents reported money removed from accounts without explanation, and re-enrolling in the zoned school mid-year revokes the balance.</li>
+<li>For families educating at home through the program: per Senate Education Chairman Greg Hembree, ineligibility for high school athletics, diplomas and lottery-funded college scholarships. <span class="src attr">The State, April 2026</span></li>
+</ul>
+<p>Vendors market the account as the family’s. Outschool, an online class seller, advertises that the program gives families direct control over how education funds are used.</p>
+</section>
+
+<section id="testing">
+<p class="eyebrow">06 · Test data</p>
+<h2>Most “missing data” was never required</h2>
+<p>EOC working papers contradict the headlines built on them. For 2024-25, the agency broke down 738 students with no test scores, as transmitted February 27, 2026:</p>
+<div class="tbl"><table>
+<thead><tr><th>Reason no score was included</th><th class="num">Students</th></tr></thead>
+<tbody>
+<tr><td>Kindergarten through 2nd grade, marked not required by law</td><td class="num">475</td></tr>
+<tr><td>12th grade</td><td class="num">102</td></tr>
+<tr><td>Did not submit data (removed from the program)</td><td class="num">78</td></tr>
+<tr><td>Complied; scores stuck in data transfer</td><td class="num">52</td></tr>
+<tr><td>Documented disability (IEP, ISP, 504)</td><td class="num">31</td></tr>
+<tr class="total"><td>Total</td><td class="num">738</td></tr>
+</tbody>
+</table></div>
+<p class="caption">Education Oversight Committee, subcommittee slides, Sept. 21, 2026.</p>
+<p>Seventy-eight students, about 11%, failed to submit. A May 2026 version lists five figures that add to 615 against a stated total of 629, and the slides do not explain the gap.</p>
+<p>Tests the Department accepts were set aside. Its FAQ lists nationally norm-referenced tests such as the Iowa as acceptable, yet 132 Iowa, 30 Stanford 10 and 3 CLT records from 2024-25 appear among results the EOC left out.</p>
+<p>EOC slides tie a usable test to Department approval, state-standards alignment and a linking study, and the EOC’s posted linking studies cover MAP, i-Ready, STAR and MVPA. Families using tests the Department accepts were counted among the unusable. The EOC’s own summary, about one in 10 students with usable results, is what press and legislators repeated.</p>
+<p>In December 2026, the EOC used SC READY results only, for grades 3 through 8. Of 5,714 participants in those grades, it counted 1,016, or 18%, as having usable SC READY results. Coverage does not say whether results from other Department-accepted tests were converted or left out.</p>
+<h3>What the 18% showed</h3>
+<div class="cards">
+<div class="card"><span class="k">English</span>50% of scholarship students met grade level, against 52% of public school pupils in poverty. Not statistically significant.</div>
+<div class="card"><span class="k">Math</span>31% against 37%. Statistically significant; the report called the size of the difference negligible.</div>
+<div class="card"><span class="k">Growth</span>No significant difference in either subject.</div>
+<div class="card"><span class="k">Cause</span>The report states its findings do not show the program caused any result.</div>
+</div>
+<p>By the report’s own measures, that is no meaningful difference in either direction. Coverage framed it as no academic advantage and put the math result first as significantly worse, with negligible after it. Scholarship families qualified at up to 300% of the federal poverty line, $96,450 for a family of four. Coverage called the comparison economically comparable without saying which scholarship students qualified for it.</p>
+<p>Of the reported spending, $2.59 million was paid from the accounts of 1,192 students in grades 3 through 12 with no assessment data. Nothing in the coverage says how many of them were required to test. Statute puts the testing duty on providers giving full-time instruction (§59-8-150(C)), and students with IEP exemptions are excluded.</p>
+</section>
+
+<section id="accounts">
+<p class="eyebrow">07 · Official accounts</p>
+<h2>Every official account fails against its own paperwork</h2>
+<p>Each office’s public account is contradicted or left unsupported by a record that office produced or received.</p>
+<ul class="accounts">
+<li><strong>Senate sponsors</strong>Sen. Greg Hembree sponsored S.62 with Senators Rice and Grooms. In February 2025 the Revenue and Fiscal Affairs Office told the House committee the bill opened eligibility to “current public school, home school, or private school students.” In March 2025, by the Department’s account, legislators received its FAQ saying the law “creates the ability to educate at home using the ESTF program.” <span class="src attr">Post and Courier, March 2026</span> The bill passed in May. In February 2026 Hembree told Weaver, “I have been made a liar through your interpretation and your implementation.” A month later he said he still had confidence in her. <span class="src attr">The State, March 2026</span> Hembree also said, as the Gazette quoted him, “These are public dollars. We can’t just throw them out there and hope it’s done right.” <span class="src attr">SC Daily Gazette, Feb. 16, 2026</span> His statute says they are “not funds of the State.” He filed S.692 on Dec. 10, 2025, to strike the catch-all line and the attendance shortcut. It went to the Senate Education Committee, which he chairs, appeared on its agendas four times, and was never reported out. Their statute also lets a signed award agreement satisfy compulsory attendance, through an attestation of instruction in core subjects and testing. That provision matters only for a child not enrolled full time in a school.</li>
+<li><strong>Department of Education</strong>The Department’s own program page says it contracted with ClassWallet “to manage the distribution of scholarship funds to participating families.” Its statute bars reimbursing parents and bars providers from sharing the money with them (§§59-8-125(A), 59-8-120(G)), and its Participant Guide tells families leftover money goes back to the State. Superintendent Ellen Weaver told senators in February 2026, “Our role is not to reshape policy.” <span class="src attr">SC Daily Gazette, Feb. 19, 2026</span> As the SC Daily Gazette reported her letter to senators after their Feb. 4 hearing, she said several expense categories fit only a parent teaching a child outside a traditional classroom, and that the Department itself oversaw these students in place of a district, a homeschool association or a parent group. The Gazette called the result a fourth option for homeschooling, and by its account of the same letter, about 1,000 families used taxpayer money from the program to educate their children at home. <span class="src attr">SC Daily Gazette, Feb. 16, 2026</span> She also told senators these students are not technically homeschoolers. <span class="src attr">Post and Courier, July 26, 2026</span> At a February Senate hearing she said, “We don’t believe that we have the statutory authority to deny these students,” speaking of students who meet the program’s criteria. <span class="src attr">The State, April 2026</span> That option exists only because the Department approved it.</li>
+<li><strong>Department’s annual report</strong>University of Arkansas researchers prepared it, and the Department released it December 10, 2026 at Soaring Eagles Christian Academy, a participating school. Coverage reported national percentile results of 56.9 in reading, 52.7 in math and 54.1 composite, with no sample sizes, test names or comparison method.</li>
+<li><strong>Education Oversight Committee</strong>Its public findings said data was missing. Its own first-year breakdown shows most students without scores were not required to test, and it set aside tests the Department accepts.</li>
+<li><strong>Senate leadership</strong>Senate Majority Leader Shane Massey said the Department’s claim that the law allows it was deliberately misleading. Of the Department’s position, the leader of the chamber that writes the law said, “I don’t think we can change it.” <span class="src attr">Post and Courier, July 26, 2026</span> In April the Senate put a limit on new home-educated students into its budget; the July 22 budget compromise dropped it, citing House rules on what a spending bill can contain. House Education Chairwoman Shannon Erickson said she had known about unbundling for a year or two, had not looked into it, and leaned heavily on the Department. <span class="src attr">Post and Courier, March 2026</span></li>
+<li><strong>Reclaimed money</strong>Asked about the misallocated first-year funds, the Department declined to comment.</li>
+</ul>
+<p>Officials accuse one another of misleading the public. Their own records show each of them doing it.</p>
+</section>
+
+<section id="growth">
+<p class="eyebrow">08 · Expansion</p>
+<h2>Called a failure every year, expanded every year</h2>
+<p>Each year the program is described as a mess, and each year it grows. More than $210 million has been allocated to it over three years. <span class="src attr">WIS/WTOC, Sept. 22, 2026</span></p>
+<div class="tbl"><table>
+<thead><tr><th>Measure</th><th>Earlier</th><th>Now</th></tr></thead>
+<tbody>
+<tr><td>Amount per student</td><td>$6,000 (2023 law)</td><td>$7,500 (2025-26); $7,634 (2026-27)</td></tr>
+<tr><td>Student cap</td><td>10,000 (2025-26)</td><td>15,000 (2026-27); 20,000 requested</td></tr>
+<tr><td>Household income limit</td><td>200% of poverty line (2024-25)</td><td>300% (2025-26); 500% (2026-27)</td></tr>
+<tr><td>Department’s administrative share</td><td>2% (original law)</td><td>Up to 5%, shared with the trustee’s fee</td></tr>
+<tr><td>Prior public school attendance</td><td>Required (2024-25)</td><td>Not required (from 2025)</td></tr>
+</tbody>
+</table></div>
+<p>After the EOC found the Department approved applicants without verifying eligibility, the program grew. In February 2026, with no test scores yet reported to legislators or the EOC, the Department asked for 20,000 scholarships. That is 5,000 above the statutory number, at an added $61.4 million, and Governor Henry McMaster repeated the request.</p>
+<h3>2026: the whole cycle in one year</h3>
+<ol class="timeline">
+<li><span class="d">February</span>Senators say the Department misled them. Hembree tells Weaver her Department’s interpretation has made him a liar.</li>
+<li><span class="d">March 3</span>A Senate Education subcommittee asks the Legislative Audit Council to review the program.</li>
+<li><span class="d">March 11</span>Hembree’s bill, S.692, sits on his own full committee’s agenda. It is never reported out.</li>
+<li><span class="d">April</span>Hembree calls the home-education track a catastrophe. The Senate writes a limit on new home-educated students into its budget.</li>
+<li><span class="d">July 22</span>The budget compromise drops the limit. For 2026-27, 2,524 accepted students plan to unbundle, up from about 1,180.</li>
+<li class="last"><span class="d">December</span>No audit report has been published.</li>
+</ol>
+<p>This arrangement is organized and deliberate. Lawmakers were told in writing in February 2025 who the rewritten program would serve, and passed it. They rebuilt the fund to keep tuition money flowing to private schools after the Supreme Court said no.</p>
+<p>Every correction since has added testing, tracking and categories for families. No correction on record has recovered a dollar from a vendor. Presenting each outcome as a mistake leaves no one responsible while the money keeps moving.</p>
+</section>
+
+<section id="home">
+<p class="eyebrow">09 · Home education</p>
+<h2>Homeschool families pulled into a program they refused</h2>
+<p>Homeschool families asked to be kept out, and the law kept the three statutory options out. Senators acknowledge the statute excluded homeschoolers at the request of homeschool families and associations who feared added oversight. <span class="src attr">SC Daily Gazette, Feb. 16, 2026</span> Parents must attest they will not homeschool under §59-65-40, §59-65-45 or §59-65-47.</p>
+<p>The Department let home education in anyway. It read the expense line for anything “approved by the department to enable personalized learning” as allowing it. The statute also lets a signed award agreement, with an attestation of core-subject instruction and testing, satisfy compulsory attendance.</p>
+<p>Lawmakers wrote both lines. Together they create a home-based track that is not legally homeschool.</p>
+<div class="stats" style="grid-template-columns:repeat(3,1fr)">
+<div class="stat"><b>~1,200</b><span>of 10,000 students signed up to be educated at home, 2025-26</span></div>
+<div class="stat"><b>2,600+</b><span>of 15,000 awards for 2026-27, April</span></div>
+<div class="stat"><b>2,524</b><span>of 15,000 accepted plan to unbundle, July</span></div>
+</div>
+<p>Weaver told senators she did not know how many of the 2025-26 sign-ups were actually educated at home, because some had moved to private school. <span class="src attr">SC Daily Gazette, March 3, 2026; The State, April 2026; Post and Courier, July 26, 2026</span></p>
+<p>Once families were in, the strings followed:</p>
+<ul>
+<li>Hembree said of the arrangement, “This approach has been a catastrophe.” Some senators described the money as going to unaccountable participants.</li>
+<li>In April 2026 the Senate put a clause into its budget to keep roughly 1,000 current students, 958 of them re-awarded, block about 1,700 first-time awardees, and treat those remaining as Option 1 homeschoolers with the Department in the district’s place. The July 22 budget compromise dropped it.</li>
+<li>Hembree’s bill, S.692, would have struck the catch-all line and the attendance shortcut and barred any home-based personalized learning program the State Board had not approved. It never left his own committee.</li>
+</ul>
+<p>Senators knew the families’ objection was oversight and answered with more of it. Press already calls them homeschool students. Their test scores will be reported the same way, though by attestation these families are outside the statutory homeschool options.</p>
+<p>Homeschool entered the statistics through a catch-all box. The 2025-26 application asked only whether a student was entering kindergarten, came from public school, or “other,” and 59% of 16,127 applications checked other. An enrollment helper with the Palmetto Promise Institute, which advocates for the program and which the superintendent founded and led until 2022, said they likely came from private school, though some may have been homeschooled.</p>
+<p>The Department’s own count folds homeschoolers into private school. Of the 10,000 slots for 2025-26, it reported 5,641 going to students who had been in private school or homeschooled the year before, as a single figure. <span class="src attr">Post and Courier, March 2026</span></p>
+<p>That guess became “private school or homeschooled” in news coverage. In comment threads under the WIS report it became a claim that 85% of the money went to homeschooled or private school children, a figure found in no report reviewed here.</p>
+</section>
+
+<section id="binding">
+<p class="eyebrow">10 · Findings that bind</p>
+<h2>Only the state’s findings bind</h2>
+<p>Every study in this debate was paid for or produced by a party with a stake in its finding; the sponsors are listed under Sources and research below. Private studies bind no one.</p>
+<p>State agency findings become testing mandates, eligibility rules and the categories a child is filed under. Whichever state report prevails, more children outside public school are counted, tested and categorized.</p>
+</section>
+
+<section id="public">
+<p class="eyebrow">11 · Public reaction</p>
+<h2>People are set against each other while the program runs</h2>
+<p>Each official supplies one line, and the public carries it against other families. Under the WIS post, commenters repeated what they were handed. They said the money goes to families, the data is missing, nobody knows who is spending it, and the program shows no advantage.</p>
+<p>Public school defenders turned on private school families, and private school defenders on public schools. Homeschoolers were folded in with private schools as people taking money they did not need. Each side treated its piece of the official account as the whole truth.</p>
+<p>No comment in the thread, as captured, named the trustee, ClassWallet, the rollover rule, the clause that keeps the money from ever returning to the treasury, or the vendors already paid. No official put those facts in a release, and no reporter put them in a story. The program runs.</p>
+</section>
+
+<section id="records">
+<p class="eyebrow">12 · Records</p>
+<h2>Records that exist and have not been reported</h2>
+<p>Each of these exists under the statute, the program’s contracts or the public record. None has been published.</p>
+<ul class="records">
+<li>The trustee’s identity, appointment by the State Superintendent and contract (§59-8-120(A)(2), §59-8-125(C)).</li>
+<li>The trustee’s statement of economic interests, which statute requires (§59-8-120(A)(2)).</li>
+<li>The trustee’s fee invoices, which the Department pays on receipt (§59-8-125(C)).</li>
+<li>The names behind the Department’s 2024-25 administrative report: the Program Trustee ($12,831.75 in fees), the primary administrative contractor ($261,450) and the provider of participant navigation supports ($88,737.50).</li>
+<li>The Department’s contract with ClassWallet.</li>
+<li>Transaction records for every payment through ClassWallet: vendor, amount, date and item.</li>
+<li>The Department’s flagged-transaction reviews, and the second case it referred to SLED.</li>
+<li>The approved individual providers, checked against participating parents. No rule bars a parent from being approved and paid as their own child’s provider.</li>
+<li>Where the $1.4 million pulled back in 2024 went, and what the $63,670 spent before removal bought.</li>
+<li>The fund’s earnings to date, which the statute keeps in the fund (§59-8-120(A)(1)).</li>
+<li>Superintendent Weaver’s February 2026 letter to senators, which no outlet has published in full.</li>
+<li>The Legislative Audit Council review senators requested on March 3, 2026.</li>
+</ul>
+</section>
+
+<section id="sources">
+<p class="eyebrow">13 · Sources and research</p>
+<h2>Every study has a sponsor with a stake</h2>
+<p>Each finding in this debate matches the interest of whoever paid for it.</p>
+<div class="tbl"><table>
+<thead><tr><th>Study</th><th>Produced or paid for by</th><th>Headline finding</th></tr></thead>
+<tbody>
+<tr><td>EOC program reviews</td><td>Education Oversight Committee, whose stated mission is improving South Carolina’s public education</td><td>Data missing; no advantage over public school</td></tr>
+<tr><td>Department’s annual program report</td><td>University of Arkansas researchers, for the Department that runs the program</td><td>Strong performance, growing participation</td></tr>
+<tr><td>Cardus homeschool adults report (2025)</td><td>University of Arkansas Department of Education Reform, Baylor Center for School Leadership, Cardus</td><td>Long-term homeschoolers lead on faith, marriage, giving and mental health</td></tr>
+<tr><td>Harvard Human Flourishing Program schooling study (2021)</td><td>Program grants include the John Templeton Foundation, among them religion and flourishing research; the paper’s own funder is not confirmed here</td><td>Homeschoolers volunteer more, forgive more, attend services more</td></tr>
+<tr><td>NHERI achievement studies, 1990–2010</td><td>Sponsored by HSLDA; volunteer families told the results would be used for advocacy</td><td>Homeschoolers far above national averages</td></tr>
+</tbody>
+</table></div>
+<p>One university appears twice. University of Arkansas researchers wrote the Department’s favorable program report, and the university’s Department of Education Reform helped fund the homeschool outcomes study. Samples are small: Cardus compared 181 homeschooled adults with 2,169 others, and Harvard had 187 homeschooled among 12,288.</p>
+
+<details>
+<summary>Sources</summary>
+<h3>Statute and legislation</h3>
+<ul>
+<li>S.C. Code Title 59, Chapter 8: <a href="https://www.scstatehouse.gov/code/t59c008.php">scstatehouse.gov/code/t59c008.php</a></li>
+<li>S.C. Code Title 59, Chapter 8, 2024 edition (2023 law): <a href="https://www.scstatehouse.gov/Archives/CodeofLaws2024/t59c008.php">scstatehouse.gov/Archives/CodeofLaws2024/t59c008.php</a></li>
+<li>S.62 / Act 11 of 2025, enacted text and history: <a href="https://www.scstatehouse.gov/sess126_2025-2026/bills/62.htm">scstatehouse.gov/sess126_2025-2026/bills/62.htm</a></li>
+<li>S.62, House committee version with recitals, Feb. 20, 2025: <a href="https://www.scstatehouse.gov/sess126_2025-2026/prever/62_20250220.htm">scstatehouse.gov/sess126_2025-2026/prever/62_20250220.htm</a></li>
+<li>S.62, House Education and Public Works Committee amendment: <a href="https://www.scstatehouse.gov/amendments.php?KEY=33237">scstatehouse.gov/amendments.php?KEY=33237</a></li>
+<li>RFA fiscal impact statement, Feb. 2025: <a href="https://www.scstatehouse.gov/sess126_2025-2026/fiscalimpactstatements/S0062%202025-02-20%20amended.pdf">scstatehouse.gov, S0062 2025-02-20 amended</a></li>
+<li>H.935 (2022), Education Scholarship Account Act, March 28, 2022 version: <a href="https://www.scstatehouse.gov/sess124_2021-2022/prever/935_20220328.htm">scstatehouse.gov/sess124_2021-2022/prever/935_20220328.htm</a></li>
+<li>S.692 (2026), Hembree: <a href="https://www.scstatehouse.gov/sess126_2025-2026/bills/692">scstatehouse.gov/sess126_2025-2026/bills/692</a></li>
+<li>Senate Education subcommittee notice, March 3, 2026 (S.692): <a href="https://www.scstatehouse.gov/agendas/126s16083.pdf">scstatehouse.gov/agendas/126s16083.pdf</a></li>
+<li>Senate Education full committee notice, March 11, 2026 (S.692): <a href="https://scstatehouse.gov/agendas/126s16085.pdf">scstatehouse.gov/agendas/126s16085.pdf</a></li>
+<li><em>Eidson v. S.C. Department of Education</em>, Op. No. 28235 (Sept. 11, 2024): <a href="https://law.justia.com/cases/south-carolina/supreme-court/2024/28235.html">law.justia.com</a></li>
+<li>Institute for Justice, South Carolina ESA case page: <a href="https://ij.org/case/south-carolina-esas/">ij.org/case/south-carolina-esas/</a></li>
+</ul>
+<h3>Department, agencies and contractors</h3>
+<ul>
+<li>SCDE ESTF FAQ: <a href="https://ed.sc.gov/newsroom/estf-faq/">ed.sc.gov/newsroom/estf-faq/</a></li>
+<li>SCDE ESTF program page (ClassWallet contract): <a href="https://ed.sc.gov/newsroom/strategic-engagement/education-scholarship-trust-fund-program">ed.sc.gov, ESTF program</a></li>
+<li>ESTF program site (guides and reports): <a href="https://sc-estf-program.com/en">sc-estf-program.com</a></li>
+<li>2026-27 Participant Guide: <a href="https://sc-estf-program.com/hubfs/SCDE-handbook-participant.pdf">sc-estf-program.com, participant guide</a></li>
+<li>2026-27 Education Service Provider Guide: <a href="https://sc-estf-program.com/hubfs/SCDE-handbook-svc%20provider.pdf">sc-estf-program.com, provider guide</a></li>
+<li>ESTF Report to General Assembly on Administrative Spending, Dec. 2025: <a href="https://sc-estf-program.com/hubfs/12312025%20ESTF%20_125B%20Reporting%20to%20SFC_HWM%202025.pdf">sc-estf-program.com, §59-8-125(B) report</a></li>
+<li>SCDE FY2025-26 Accountability Report: <a href="https://www.scstatehouse.gov/reports/aar2026/H630.pdf">scstatehouse.gov/reports/aar2026/H630.pdf</a></li>
+<li>SCDE release on the 10,000-student cap: <a href="https://ed.sc.gov/newsroom/news-releases/sc-estf-program-reaches-10000-student-landmark">ed.sc.gov</a></li>
+<li>SCDE annual report release, Dec. 10, 2026: <a href="https://ed.sc.gov/newsroom/news-releases/scde-releases-annual-scholarship-report/">ed.sc.gov</a></li>
+<li>SCDE press kit (superintendent biography): <a href="https://www.ed.sc.gov/newsroom/press-kit/">ed.sc.gov/newsroom/press-kit/</a></li>
+<li>EOC release on Ellen Weaver’s election as chair: <a href="https://eoc.sc.gov/node/2116">eoc.sc.gov/node/2116</a></li>
+<li>ClassWallet SC ESTF page: <a href="https://classwallet.com/programs/southcarolinaestf/">classwallet.com/programs/southcarolinaestf/</a></li>
+<li>EOC subcommittee slides, Sept. 21, 2026: <a href="https://eoc.sc.gov/sites/eoc/files/Documents/ASA%20Sept%2021%202026%20PPT.pdf">eoc.sc.gov</a></li>
+<li>EOC accountability page (SC READY linking studies): <a href="https://www.eoc.sc.gov/node/1066">eoc.sc.gov/node/1066</a></li>
+<li>EOC 2026 Annual Report: <a href="https://www.scstatehouse.gov/reports/EducationOversightComm/SC%20Education%20Oversight%20Committee%202026%20Annual%20Report.pdf">scstatehouse.gov</a></li>
+<li>ESTF Review Panel agenda, Aug. 5, 2026: <a href="https://www.scstatehouse.gov/agendas/126s16617.pdf">scstatehouse.gov/agendas/126s16617.pdf</a></li>
+<li>SLED release, Feb. 19, 2026 (charges at the Department’s request): <a href="https://www.sled.sc.gov/index.php/about/updates/sled-charges-calhoun-county-woman-breach-trust-fraudulent-intent">sled.sc.gov</a></li>
+<li>Cato Institute, testimony to the Senate Education Committee on S.692, Feb. 18, 2026: <a href="https://www.cato.org/testimony/testimony-bill-amend-education-scholarship-trust-fund">cato.org</a></li>
+</ul>
+<h3>Coverage</h3>
+<ul>
+<li>WIS, Dec. 14, 2026: <a href="https://www.wistv.com/2026/12/14/new-report-finds-no-clear-academic-advantage-south-carolina-school-choice-students-raises-spending-concerns/">wistv.com</a></li>
+<li>Times and Democrat (Department report): <a href="https://thetandd.com/news/community/article_7172c136-1f9e-5763-8838-e1a080926798.html">thetandd.com</a></li>
+<li>Manning Live (provider counts): <a href="http://manninglive.com/stories/scde-releases-annual-scholarship-report,207303">manninglive.com</a></li>
+<li>SC Daily Gazette, Jan. 12, 2026: <a href="https://scdailygazette.com/2026/01/12/sc-students-booted-from-k-12-voucher-program-spent-64k-the-problem-didnt-repeat-report-says/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, Feb. 16, 2026: <a href="https://scdailygazette.com/2026/02/16/sc-parents-fear-losing-vouchers-for-homeschooling-senators-say-they-never-shouldve-been-approved/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, Feb. 19, 2026: <a href="https://scdailygazette.com/2026/02/19/a-real-trust-problem-senators-question-sc-superintendents-judgment-giving-homeschoolers-vouchers/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, March 3, 2026 (Legislative Audit Council request): <a href="https://scdailygazette.com/2026/03/03/sc-senators-request-investigation-into-use-of-k-12-vouchers-for-homeschooling/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, April 8, 2026 (Senate Finance): <a href="https://scdailygazette.com/2026/04/08/sc-senator-proposes-capping-k-12-vouchers-at-10000-students-after-homeschooling-concerns/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, Sept. 21, 2026: <a href="https://scdailygazette.com/2026/09/21/2-years-into-k-12-voucher-program-sc-leaders-dont-know-how-students-are-performing/">scdailygazette.com</a></li>
+<li>SC Daily Gazette, application data (“other” category): <a href="https://www.yahoo.com/news/articles/application-window-open-k-12-193020284.html">yahoo.com</a></li>
+<li>SC Daily Gazette, House plan and the trustee, 2025: <a href="https://www.yahoo.com/news/sc-house-voucher-plan-intentionally-133049225.html">yahoo.com</a></li>
+<li>Post and Courier, March 2026 (Department FAQ; prior schooling of recipients), as reprinted: <a href="https://palmettopromise.org/most-new-sc-voucher-recipients-already-were-being-privately-educated-state-says">palmettopromise.org</a></li>
+<li>Post and Courier, July 26, 2026 (budget compromise; 2026-27 count): <a href="https://www.postandcourier.com/politics/sc-unbundlers-homeschoolers-voucher-program/article_049037b0-b91f-4626-8b5e-afdba9d8de4c.html">postandcourier.com</a></li>
+<li>The State, March 2025, $1.5 million to ineligible students: <a href="https://www.aol.com/sc-gave-1-5m-scholarships-100000400.html">aol.com</a></li>
+<li>The State, Zak Koeske, “As discontent mounts over SC school voucher program, state senators request investigation,” March 2026 (Tribune Content Agency syndication)</li>
+<li>The State, April 2026, Senate plan on home-educated students: <a href="https://www.aol.com/news/curbing-catastrophe-sc-senate-plan-164713276.html">aol.com</a></li>
+<li>The State, applicants’ prior schools: <a href="https://www.aol.com/articles/sc-most-school-voucher-applicants-090000644.html">aol.com</a></li>
+<li>WTOC/WIS, $210 million allocated, Sept. 22, 2026: <a href="https://www.wtoc.com/2026/09/22/are-they-working-lawmakers-education-officials-clash-over-sc-school-voucher-test-results/">wtoc.com</a></li>
+<li>Outschool SC ESTF guide: <a href="https://outschool.com/esa-guides/south-carolina">outschool.com</a></li>
+<li>WIS TV Facebook post and comments, Dec. 14–15, 2026</li>
+</ul>
+<h3>Research</h3>
+<ul>
+<li>Cardus, Diverse Outcomes for a Diverse Population (2025): <a href="https://www.cardus.ca/research/education/reports/diverse-outcomes-for-a-diverse-population/">cardus.ca</a></li>
+<li>Harvard HFP schooling types study, PLOS ONE (2021): <a href="https://hfh.fas.harvard.edu/sites/projects.iq.harvard.edu/files/pik/files/journal.pone_.0258723.pdf">hfh.fas.harvard.edu</a></li>
+<li>Harvard HFP grants: <a href="https://hfh.fas.harvard.edu/grants">hfh.fas.harvard.edu/grants</a></li>
+<li>Kunzman &amp; Gaither review, summarized: <a href="https://fee.org/articles/5-things-the-science-says-about-homeschooling/">fee.org</a></li>
+</ul>
+</details>
+</section>
+
+<footer>
+<p>Statute citations are to the South Carolina Code of Laws, Title 59, Chapter 8, as amended by Act 11 of 2025. Quotations are attributed to the record they come from. Where a news outlet paraphrased an official, the wording is attributed to the outlet and left unquoted.</p>
+<div class="ror">
+<p class="eyebrow">Reservation of rights and constitutional notice</p>
+<p>This document is published by a living man, sui juris, in proper person, exercising rights secured by the First Amendment to the Constitution of the United States, Article I §2 of the Constitution of the State of South Carolina (religious freedom, freedom of speech and of the press), and Article I §3 of the Constitution of the State of South Carolina (due process). No content herein constitutes legal advice. Every figure is sourced to the South Carolina Code of Laws, the Department of Education’s own reports, legislative and court records, and reporting attributed by name. This document is not affiliated with any political campaign, any candidate for office, or any political party. It is a public interest document prepared for the information of the people of South Carolina.</p>
+<p>All rights reserved. No government agency, officer, agent, or contractor may alter, redact, suppress, or restrict the distribution of this document. Any attempt to do so constitutes prior restraint in violation of the First Amendment and is preserved as evidence. This document and all supporting records are held in multiple locations and cannot be destroyed by action against any single copy.</p>
+<p>All rights are reserved without prejudice — constitutional, statutory, and common law. Nothing in this document constitutes a waiver of any right, claim, or remedy. UCC 1-308.</p>
+<p class="sig">IAMINMYFATHERASHEINME<br>Glory to Elohim YHWH<br>Via Lucis Christi<br>Ezekiel 34:10</p>
+</div>
+<p>December 2026</p>
+</footer>
+
+</main>
+</body>
+</html>
